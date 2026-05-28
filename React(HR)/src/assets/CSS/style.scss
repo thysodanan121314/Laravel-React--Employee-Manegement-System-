@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* Global Variables converted to custom properties */
+:root {
+  --primary-font: "DM Sans", sans-serif;
+  --primary-white: #FFF;
+  --primary-color: #43c3D1;
+  --primary-black: #061123;
+  --secondary-color: #0284FF;
+  --tertiary-color: #2F4858;
+}
+$primary-color: red;
+$secondary-color: blue;
+$text-color: black;
+$footer-bg: #181a1b;
+$footer-title: #ffb400;
+$footer-link: #fff;
+$footer-link-hover: $secondary-color;
+$footer-border: #222324;
+$footer-text: #d0d0d0;
+$footer-copyright: #cccccc;
+$footer-service-highlight: #d23a43;
+
+body {
+  font-family: var(--primary-font);
+  font-size: 1em;
+  color: var(--primary-black);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 2em;
+}
+
+h3 {
+  font-size: 1.3em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-black);
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+.primary-text {
+  color: var(--primary-color);
+}
+
+.secondary-text {
+  color: var(--secondary-color);
+}
+
+ul {
+  padding-left: 0;
+}
+
+ul li {
+  list-style: none;
+}
+
+.container {
+  max-width: 1540px;
+}
+
+/* Button styles */
+.btn.btn-size {
+  background-color: rgba(6, 17, 35, 0.03);
+  border-color: rgba(6, 17, 35, 0.05);
+  padding: 7px 15px;
+}
+
+.btn.btn-size.active {
+  border-color: rgba(6, 17, 35, 0.20);
+}
+
+.btn.btn-size:hover {
+  border-color: rgba(6, 17, 35, 0.20);
+  color: var(--primary-black);
+}
+
+.btn.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  padding: 7px 25px;
+}
+
+.btn.btn-primary:hover {
+  background-color: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--primary-white);
+}
+
+.btn.btn-secondary {
+  background-color: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--primary-white);
+  padding: 7px 25px;
+}
+
+.btn.btn-secondary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--primary-white);
+}
+
+/* Section 1 styles - Fixed */
+.section-1 {
+  width: 100%;
+  height: 950px;
+  position: relative;
+}
+
+.section-1 .swiper {
+  width: 100%;
+//   height: 100%;
+}
+
+.section-1 .swiper .swiper-wrapper {
+  height: 100%;
+}
+
+.section-1 .swiper .swiper-wrapper .swiper-slide {
+  height: 750px;
+  width: 100%;
+}
+
+.section-1 .swiper .swiper-wrapper .swiper-slide .content {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.footer {
+  background: $footer-bg;
+  color: $footer-text;
+  padding: 56px 0 0 0;
+  font-family: "Poppins", "Parkinsans", sans-serif;
+  margin-top: 60px;
+
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+  .footer-col {
+    flex: 1 1 200px;
+    min-width: 200px;
+    margin-bottom: 20px;
+  }
+  .footer-title {
+    color: $footer-title;
+    font-size: 1.17rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .footer-desc {
+    color: $footer-text;
+    font-size: 1rem;
+    margin-bottom: 0.8em;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .footer-links,
+  .footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-links li,
+  .footer-contact li {
+    margin-bottom: 8px;
+  }
+  .footer-links a {
+    color: $footer-link;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: color 0.2s;
+  }
+//   .footer-links a:hover {
+//     color: $footer-link-hover;
+//   }
+  .footer-links .service-highlight {
+    color: $footer-service-highlight;
+    font-weight: 600;
+  }
+  .footer-contact {
+    // color: $footer-link;
+    font-size: 1rem;
+    line-height: 1.7;
+    word-break: break-all;
+  }
+
+  .footer-divider {
+    height: 1px;
+    background: $footer-border;
+    margin: 24px 0 0 0;
+    border: none;
+    width: 100%;
+  }
+
+  .footer-copyright {
+    text-align: center;
+
+    font-size: 0.96rem;
+    padding: 16px 0 8px 0;
+    font-weight: 400;
+    letter-spacing: 0.1px;
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .footer-main {
+    flex-direction: column;
+    gap: 0;
+  }
+  .footer-col {
+    min-width: 0;
+  }
+}
